@@ -1,5 +1,7 @@
 services:
   app:
+    # A ceiling, not yet measured: a container with none can take the whole machine.
+    mem_limit: 8g
     build:
       context: .
       target: dev
